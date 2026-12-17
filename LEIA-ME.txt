@@ -1,0 +1,21 @@
+ORIGINS OF PROFESSION - Forge 1.16.5
+
+GERAR O .JAR PELO GITHUB (gratis, nao precisa instalar Java)
+1. Crie uma conta em github.com e um repositorio novo (New repository).
+2. Extraia este zip. No repositorio: Add file > Upload files. Arraste a pasta
+   "src" e os arquivos build.gradle e settings.gradle. Clique em Commit changes.
+3. Add file > Create new file. No nome, digite:  .github/workflows/build.yml
+   Cole o conteudo de build.yml.txt e clique em Commit changes.
+4. Abra a aba Actions e espere "Compilar mod" terminar (varios minutos).
+5. Verde: clique na execucao e baixe "mod" em Artifacts. Dentro esta o .jar.
+   Vermelho: clique na execucao, copie o erro e envie para o Claude.
+
+INSTALAR
+- Instale o Forge 1.16.5 (36.2.34 ou mais novo) e coloque o .jar em .minecraft/mods.
+- Nao precisa de outras dependencias.
+
+NO JOGO
+- A tela de profissoes abre ao entrar. Se fechar, use /profissao.
+- /profissao resetar troca a profissao (somente com cheats/op).
+- Ferreiro: retire o item da bancada clicando SEM Shift para sortear a raridade.
+- Chances de raridade: config/profissoes-common.toml
